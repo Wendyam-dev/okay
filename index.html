@@ -1,9 +1,10 @@
 <!doctype html>
-<html lang="en">
+<html lang="fr">
     <head>
         <meta charset="utf-8">
+        <meta name="description" content="Carte interactive des défaillances d'entreprises par département en Auvergne-Rhône-Alpes, réalisée sous QGIS et exportée avec qgis2web.">
         <meta http-equiv="X-UA-Compatible" content="IE=edge">
-        <meta name="viewport" content="initial-scale=1,user-scalable=no,maximum-scale=1,width=device-width">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
         <meta name="mobile-web-app-capable" content="yes">
         <meta name="apple-mobile-web-app-capable" content="yes">
         <link rel="stylesheet" href="./resources/ol.css">
@@ -43,12 +44,12 @@
             margin: 0;
         }
         </style>
-        <title></title>
+        <title>Défaillances d'entreprises en Auvergne-Rhône-Alpes — carte interactive</title>
     </head>
     <body>
         <div id="map">
             <div id="popup" class="ol-popup">
-                <a href="#" id="popup-closer" class="ol-popup-closer"></a>
+                <a href="#" id="popup-closer" class="ol-popup-closer" aria-label="Fermer"></a>
                 <div id="popup-content"></div>
             </div>
         </div>
